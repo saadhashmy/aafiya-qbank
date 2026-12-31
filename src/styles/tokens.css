@@ -1,0 +1,141 @@
+:root {
+  /* Typography */
+  --font-family-base: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Backgrounds */
+  --color-background-primary: #ffffff;
+  --color-background-secondary: #f5f7f9;
+  --color-background-secondary-hover: #eef2f5;
+  --color-background-elevated: #ffffff;
+  --color-background-contrast: #314554;
+  --color-background-placeholder: #e0e6eb;
+  --color-background-search-input: #eef2f5;
+
+  /* Brand Teal & Accent */
+  --color-topbar: #0a5058;
+  --color-topbar-input: rgba(255, 255, 255, 0.12);
+  --color-topbar-input-hover: rgba(255, 255, 255, 0.18);
+  --color-background-accent: #047a88;
+  --color-background-accent-hover: #054f57;
+  --color-background-cta: #1d6670;
+  --color-background-cta-hover: #067c89;
+  --color-background-accentSubtle: #e7f6f8;
+  --color-icon-brand: #0aa6b8;
+  --color-border-accentSubtle: #85d3dc;
+  --color-brand-magenta: #d35485;
+
+  /* Text */
+  --color-text-primary: #1a1c1c;
+  --color-text-secondary: #40515e;
+  --color-text-tertiary: #5a7183;
+  --color-text-quaternary: #a3b2bd;
+  --color-text-accent: #047a88;
+  --color-text-success: #0a5c45;
+  --color-text-error: #c02725;
+  --color-text-warning: #314554;
+  --color-text-info: #1c427d;
+
+  /* Borders */
+  --color-border-primary: #7b8e9d;
+  --color-border-secondary: rgba(163, 178, 189, 0.35);
+  --color-border-subtle: #e0e6eb;
+  --color-border-success: #0b8363;
+  --color-border-successSubtle: #8adcc6;
+  --color-border-error: #dd3637;
+  --color-border-errorSubtle: #f07575;
+  --color-border-warning: #df9411;
+  --color-border-warningSubtle: #f6c66f;
+  --color-border-infoSubtle: #6e95cf;
+
+  /* Q-bank Answer States */
+  --color-qbank-answer-title-correct: #d0f1e8;
+  --color-qbank-answer-explanation-correct: #e8f8f4;
+  --color-qbank-answer-border-correct: #8adcc6;
+  --color-qbank-answer-indicator-correct: #0b8363;
+
+  --color-qbank-answer-title-hint: #fceaca;
+  --color-qbank-answer-explanation-hint: #fef3e1;
+  --color-qbank-answer-border-hint: #f6c66f;
+  --color-qbank-answer-indicator-hint: #df9411;
+
+  --color-qbank-answer-title-incorrect: #fad1d1;
+  --color-qbank-answer-explanation-incorrect: #fde8e8;
+  --color-qbank-answer-border-incorrect: #f07575;
+  --color-qbank-answer-indicator-incorrect: #dd3637;
+
+  /* Text Highlights */
+  --color-highlight-keyinfo: #df9411;
+  --color-highlight-primary: #f3eb75;
+  --color-highlight-secondary: #faf5b8;
+  --color-highlight-find: #f6bc56;
+  --color-highlight-relevancePrimary: #8adcc6;
+  --color-highlight-relevanceSecondary: #d0f1e8;
+  --color-highlight-blue: #99e6ff;
+  --color-highlight-green: #a7ffa1;
+  --color-highlight-pink: #feb2ea;
+
+  /* Shadows & Radii */
+  --shadow-elevated: 0 0.3px 1px rgba(0, 0, 0, 0.006), 0 2px 8px rgba(0, 0, 0, 0.12);
+  --shadow-default-ring: 0 0 0 4px rgba(123, 142, 157, 0.1);
+  --shadow-focus-ring: 0 0 0 4px rgba(4, 122, 136, 0.25);
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-pill: 24px;
+}
+
+.isDarkmodeActive {
+  --color-background-primary: #1a1c1c;
+  --color-background-secondary: #24282d;
+  --color-background-secondary-hover: #282c34;
+  --color-background-elevated: #24282d;
+  --color-background-contrast: #14171a;
+  --color-background-placeholder: #32363e;
+  --color-background-search-input: #32363e;
+
+  --color-topbar: #07383e;
+  --color-background-accentSubtle: rgba(4, 122, 136, 0.18);
+  --color-border-accentSubtle: #0b6e7a;
+
+  --color-text-primary: #ced1d6;
+  --color-text-secondary: #b9bcc3;
+  --color-text-tertiary: #93979f;
+  --color-text-quaternary: #636871;
+  --color-text-accent: #36c2d3;
+  --color-text-success: #a6f2dd;
+  --color-text-error: #f49a9a;
+  --color-text-warning: #fae0b3;
+  --color-text-info: #9ec0f5;
+
+  --color-border-primary: #757a84;
+  --color-border-secondary: rgba(147, 149, 159, 0.28);
+  --color-border-subtle: #32363e;
+  --color-border-success: #28816b;
+  --color-border-successSubtle: #28816b;
+  --color-border-error: #a45355;
+  --color-border-errorSubtle: #a45355;
+  --color-border-warning: #a4792d;
+  --color-border-warningSubtle: #a4792d;
+
+  --color-qbank-answer-title-correct: #233d3d;
+  --color-qbank-answer-explanation-correct: #262e33;
+  --color-qbank-answer-border-correct: #28816b;
+  --color-qbank-answer-indicator-correct: #28816b;
+
+  --color-qbank-answer-title-hint: #4d412c;
+  --color-qbank-answer-explanation-hint: #32302f;
+  --color-qbank-answer-border-hint: #a4792d;
+  --color-qbank-answer-indicator-hint: #a4792d;
+
+  --color-qbank-answer-title-incorrect: #4d3237;
+  --color-qbank-answer-explanation-incorrect: #312b31;
+  --color-qbank-answer-border-incorrect: #a45355;
+  --color-qbank-answer-indicator-incorrect: #a45355;
+
+  --color-highlight-keyinfo: #df9411;
+  --color-highlight-primary: rgba(243, 235, 117, 0.35);
+  --color-highlight-secondary: rgba(250, 245, 184, 0.28);
+  --color-highlight-blue: rgba(153, 230, 255, 0.3);
+  --color-highlight-green: rgba(167, 255, 161, 0.3);
+  --color-highlight-pink: rgba(254, 178, 234, 0.3);
+}

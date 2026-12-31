@@ -1,0 +1,152 @@
+@import './tokens.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: var(--font-family-base);
+  background-color: var(--color-background-primary);
+  color: var(--color-text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-focus-ring);
+}
+
+/* Custom slim scrollbars matching AMBOSS */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(123, 142, 157, 0.35);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(123, 142, 157, 0.55);
+}
+
+/* Dotted underline for clickable AMBOSS medical terms */
+.amboss-term-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: var(--color-text-tertiary);
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1.25px;
+  cursor: pointer;
+  transition: color 0.12s ease, text-decoration-color 0.12s ease, background-color 0.12s ease;
+  border-radius: 2px;
+}
+
+.amboss-term-link:hover {
+  color: var(--color-text-accent);
+  text-decoration-color: var(--color-text-accent);
+  background-color: var(--color-background-accentSubtle);
+}
+
+/* Key Info underline highlight */
+.amboss-key-info {
+  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.amboss-key-info--active {
+  box-shadow: inset 0 -2.5px 0 0 var(--color-highlight-keyinfo);
+  background-color: rgba(223, 148, 17, 0.1);
+  border-radius: 2px;
+  padding: 0 1px;
+}
+
+/* Personal highlight colors */
+.amboss-user-hl-yellow {
+  background-color: var(--color-highlight-primary);
+  border-radius: 2px;
+}
+.amboss-user-hl-blue {
+  background-color: var(--color-highlight-blue);
+  border-radius: 2px;
+}
+.amboss-user-hl-green {
+  background-color: var(--color-highlight-green);
+  border-radius: 2px;
+}
+.amboss-user-hl-pink {
+  background-color: var(--color-highlight-pink);
+  border-radius: 2px;
+}
+
+/* Responsive Mobile Optimization */
+.desktop-only {
+  display: flex;
+}
+.mobile-only {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .desktop-only {
+    display: none !important;
+  }
+  .mobile-only {
+    display: flex !important;
+  }
+  .qbank-study-canvas {
+    padding: 14px 14px 32px !important;
+  }
+  .qbank-sidebar-responsive {
+    position: fixed !important;
+    top: 48px;
+    bottom: 0;
+    left: 0;
+    z-index: 45;
+    box-shadow: var(--shadow-elevated);
+  }
+  .qbank-sidebar-responsive.is-collapsed {
+    width: 44px !important;
+    position: relative !important;
+    top: auto;
+    bottom: auto;
+    box-shadow: none;
+  }
+  .qbank-split-drawer {
+    position: fixed !important;
+    top: 48px;
+    right: 0;
+    bottom: 0;
+    width: 100vw !important;
+    min-width: 0 !important;
+    max-width: 100vw !important;
+    z-index: 55;
+  }
+}

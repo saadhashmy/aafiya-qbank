@@ -1,0 +1,9 @@
+{
+  "appId": "com.aafiya.qbank",
+  "appName": "Aafiya Qbank",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}
